@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Séquenceur Néon Rouge",
+  "description": "Un séquenceur 16 pas réactif avec synthèse Web Audio et visuels p5.js, aux couleurs rouge et noir.",
+  "requestFramePermissions": []
+}
